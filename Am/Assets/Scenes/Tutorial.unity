@@ -167,7 +167,7 @@ GameObject:
   - component: {fileID: 334711887}
   m_Layer: 6
   m_Name: ground (5)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -204,18 +204,18 @@ BoxCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.022634506, y: -0.40041488}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 11.1, y: 1.16}
+    oldSize: {x: 22.570002, y: 1.1020509}
     newSize: {x: 11.1, y: 1.16}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 11, y: 0.45}
+  m_Size: {x: 22.651516, y: 0.316493}
   m_EdgeRadius: 0
 --- !u!212 &334711888
 SpriteRenderer:
@@ -258,7 +258,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 7ac4e0aaf66c49d45a423dfe2a5f3496, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c2db078379805164c81846ee0e0576da, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -278,8 +278,8 @@ Transform:
   m_GameObject: {fileID: 334711886}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 66, y: -416.8477, z: -6.3450375}
-  m_LocalScale: {x: 24.06008, y: 50.638424, z: 0.8456}
+  m_LocalPosition: {x: 930.0717, y: -400.4862, z: -6.3450375}
+  m_LocalScale: {x: 42.259018, y: 83.809105, z: 0.8456}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -435,7 +435,7 @@ GameObject:
   - component: {fileID: 1049852751}
   m_Layer: 6
   m_Name: ground (6)
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -472,18 +472,18 @@ BoxCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.07905054, y: -0.39265665}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 11.1, y: 1.16}
+    oldSize: {x: 22.570002, y: 1.1020509}
     newSize: {x: 11.1, y: 1.16}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 11, y: 0.45}
+  m_Size: {x: 22.616226, y: 0.2927665}
   m_EdgeRadius: 0
 --- !u!212 &1049852752
 SpriteRenderer:
@@ -526,7 +526,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 7ac4e0aaf66c49d45a423dfe2a5f3496, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c2db078379805164c81846ee0e0576da, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -546,8 +546,8 @@ Transform:
   m_GameObject: {fileID: 1049852750}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -188.8, y: -416.8477, z: -6.3450375}
-  m_LocalScale: {x: 24.06008, y: 50.638424, z: 0.8456}
+  m_LocalPosition: {x: 2, y: -400.1923, z: -6.3450375}
+  m_LocalScale: {x: 40.09949, y: 84.76872, z: 0.8456}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -599,7 +599,7 @@ Rigidbody2D:
   m_Interpolate: 1
   m_SleepingMode: 0
   m_CollisionDetection: 1
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &1215710917
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -725,6 +725,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62701f6dff486784c88d15cf4dab42cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  speed: 0
+  grounded: 0
+  counter: 0
+  max_horizontal: 200
 --- !u!58 &1215710921
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -862,8 +866,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.9758301, y: 12.546112}
-  m_SizeDelta: {x: -391.5928, y: -154.8783}
+  m_AnchoredPosition: {x: 1548.799, y: 11.6083}
+  m_SizeDelta: {x: 2965.7417, y: -153.0026}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1444877169
 MonoBehaviour:
@@ -885,7 +889,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 2e0c4c7d23f1c5e4f8f7c97d66db2135, type: 3}
+  m_Sprite: {fileID: 21300000, guid: f2c0e96d65ed89d4fb810cf58cf71082, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1020,7 +1024,7 @@ GameObject:
   - component: {fileID: 1964692380}
   m_Layer: 0
   m_Name: Rockyboy
-  m_TagString: Untagged
+  m_TagString: ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
